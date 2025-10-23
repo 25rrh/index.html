@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ESP 主催 2月のラブレター - 2026.02.19 Thu.</title>
+  <style>
+    /* === 全画面固定背景 === */
+    body {
+      background-image: url('IMG_2788.JPG'); /* ← 画像ファイル名を自分のものに変更 */
+      background-size: cover;                  /* 画面全体にフィット */
+      background-position: center center;      /* 中央寄せ */
+      background-repeat: no-repeat;            /* 繰り返しなし */
+      background-attachment: fixed;            /* 背景固定 */
+      margin: 0;
+      min-height: 100vh;
+      color: #fff;
+      font-family: "Hiragino Sans", "Helvetica Neue", Arial, sans-serif;
+      text-shadow: 1px 1px 4px rgba(0,0,0,0.6);
+      text-align: center;
+    }
+
+    /* === 背景をスマホでも固定風に表示 === */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: url('IMG_2788.JPG') center center / cover no-repeat;
+      z-index: -1;
+    }
+
+    /* === コンテンツ全体 === */
+    .container,
+    section,
+    footer {
+      background-color: rgba(0, 0, 0, 0.55); /* 半透明で文字を見やすく */
+      padding: 2rem;
+      margin: 2rem auto;
+      border-radius: 10px;
+      max-width: 900px;
+    }
+
+    h1, h2, h3, h4, h5 {
+      margin-top: 0;
+      color: #ffecec;
+    }
+
+    hr {
+      border: none;
+      border-top: 1px solid rgba(255,255,255,0.3);
+      width: 80%;
+      margin: 2rem auto;
+    }
+
+    /* === メインボタン === */
+    .main-ticket-btn, .buy-ticket-btn {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.8rem 1.6rem;
+      background-color: #ff4081;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .main-ticket-btn:hover,
+    .buy-ticket-btn:hover {
+      background-color: #e91e63;
+    }
+
+    .sns-links a {
+      color: #fff;
+      text-decoration: underline;
+      margin: 0 0.5rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>2月のラブレター</h1>
+      <h2>Presents. ESP Entertainment</h2>
+      <p>2026.02.19 (木) @ [１２号館B2ホール]</p>
+      <p class="time">
+        <strong>OPEN 17:30 / START 18:30</strong>
+      </p>
+      <a href="#ticket" class="main-ticket-btn">チケット購入はこちら</a>
+    </header>
+  </div>
+
+  <hr>
+
+  <section id="about">
+    <h3>💖 About The Event</h3>
+    <p>2026年2月19日（木）に開催される、ESP主催のスペシャル・ツーマンライブ！<br>
+    [ライブのコンセプトや、イベントへの想いなどを記述します。]</p>
+  </section>
+
+  <hr>
+
+  <section id="artists">
+    <h2>🎤 Artist Lineup</h2>
+    <article class="artist">
+      <h4>[アーティスト名 1]</h4>
+      <p>[アーティスト1の紹介文。代表曲、活動実績などを簡潔に。]</p>
+      <a href="[アーティスト1の公式URL]" target="_blank">Official Website</a>
+    </article>
+    <article class="artist">
+      <h4>[アーティスト名 2]</h4>
+      <p>[アーティスト2の紹介文。代表曲、活動実績などを簡潔に。]</p>
+      <a href="[アーティスト2の公式URL]" target="_blank">Official Website</a>
+    </article>
+  </section>
+
+  <hr>
+
+  <section id="ticket">
+    <h2>🎟️ チケット / TICKET</h2>
+    <dl>
+      <dt>料金</dt>
+      <dd>[前売料金] / [当日料金] (別途ドリンク代など)</dd>
+      <dt>券種</dt>
+      <dd>[オールスタンディング / 指定席など]</dd>
+      <dt>販売期間</dt>
+      <dd>[例：2025年12月1日(月) 10:00〜]</dd>
+    </dl>
+    <a href="[チケット販売サイトのURL]" target="_blank" class="buy-ticket-btn">✨ チケット購入ページへ</a>
+
+    <h3>ご案内 (注意事項)</h3>
+    <ul>
+      <li>[例：未就学児童入場不可]</li>
+      <li>[例：チケットのキャンセル・変更はできません。]</li>
+      <li>[その他、来場に関する重要な注意事項]</li>
+    </ul>
+  </section>
+
+  <hr>
+
+  <section id="access">
+    <h2>📍 アクセス / ACCESS</h2>
+    <h3>会場：[会場名]</h3>
+    <p>〒[会場住所]</p>
+    <p>最寄駅：[駅名] [出口]より徒歩[分数]分</p>
+    <div class="map">[会場のGoogle Map埋め込み]</div>
+    <h3>ご来場のお客様へ</h3>
+    <p>[例：会場付近での入り待ち・出待ちはご遠慮ください。]</p>
+  </section>
+
+  <hr>
+
+  <footer>
+    <p>&copy; 2026 ESP. All rights reserved.</p>
+    <div class="sns-links">
+      <a href="[ESPのX(旧Twitter) URL]" target="_blank">X (旧Twitter)</a>
+      <a href="[ESPの問い合わせURL]">お問い合わせ</a>
+    </div>
+  </footer>
+</body>
+</html>
